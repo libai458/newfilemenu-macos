@@ -1,0 +1,4 @@
+.build_tmp/
+dist/
+.DS_Store
+*.swp
